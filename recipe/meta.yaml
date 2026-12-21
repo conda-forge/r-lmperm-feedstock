@@ -4,7 +4,7 @@
 
 package:
   name: r-lmperm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: acc142c62131b321d742103a781f6e709f312d0c8727e249a229d364bd73eff1
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
